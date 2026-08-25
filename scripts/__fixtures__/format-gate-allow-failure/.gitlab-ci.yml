@@ -1,0 +1,11 @@
+# fixture：用短旗標 -c，且仍掛 allow_failure
+format:
+  stage: check
+  script:
+    - pnpm prettier -c "src/**/*.ts"
+  allow_failure: true
+
+# 陷阱：別的 job 的 allow_failure 不可被算到 format job 頭上
+other-job:
+  script:
+    - echo ok

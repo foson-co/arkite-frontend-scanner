@@ -1,0 +1,7 @@
+{
+  "name": "api-types",
+  "private": true,
+  "scripts": {
+    "gen": "openapi-typescript ./openapi.json -o ./schema.d.ts"
+  }
+}

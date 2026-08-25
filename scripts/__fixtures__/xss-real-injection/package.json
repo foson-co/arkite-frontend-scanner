@@ -1,0 +1,7 @@
+{
+  "name": "fixture-xss-real-injection",
+  "private": true,
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}

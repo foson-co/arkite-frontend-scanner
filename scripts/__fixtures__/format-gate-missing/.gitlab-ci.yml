@@ -1,0 +1,4 @@
+# fixture：只有 --write（那是修，不是檢查），不算閘門
+format-fix:
+  script:
+    - pnpm prettier --write .

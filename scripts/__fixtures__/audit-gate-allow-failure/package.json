@@ -1,0 +1,7 @@
+{
+  "name": "fixture-audit-gate-allow-failure",
+  "private": true,
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}

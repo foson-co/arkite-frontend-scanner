@@ -1,0 +1,8 @@
+{
+  "name": "fixture-format-gate",
+  "private": true,
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "zod": "^3.23.8"
+  }
+}

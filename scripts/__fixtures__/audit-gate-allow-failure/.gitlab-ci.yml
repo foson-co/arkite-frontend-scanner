@@ -1,0 +1,11 @@
+# fixture：閘門存在但仍掛 allow_failure —— 起步可以，但要訂拿掉的日期
+frontend-audit:
+  stage: check
+  script:
+    - pnpm audit --prod
+  allow_failure: true
+
+# 陷阱：**另一個** job 的 allow_failure 不可被算到 audit job 頭上
+some-other-job:
+  script:
+    - echo ok

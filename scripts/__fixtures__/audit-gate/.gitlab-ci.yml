@@ -1,0 +1,6 @@
+# fixture：閘門存在且必過。job 名刻意不叫 frontend-audit——判定認的是實際命令，不是命名
+supply-chain-check:
+  stage: check
+  script:
+    - pnpm audit --prod
+  allow_failure: false

@@ -1,0 +1,4 @@
+# fixture：完全沒有閘門。陷阱：有 pip-audit 不算數——那是後端的
+backend-audit:
+  script:
+    - pip-audit --strict

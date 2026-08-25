@@ -1,0 +1,22 @@
+{
+  "name": "@fixture/ui-core",
+  "version": "1.0.0",
+  "description": "fixture：從 repo root 直接發布的單一 package library（arkite-ui 型）",
+  "keywords": [
+    "zod",
+    "ui"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}

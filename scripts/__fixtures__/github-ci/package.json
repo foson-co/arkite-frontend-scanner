@@ -1,0 +1,14 @@
+{
+  "name": "fixture-github-ci",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --max-warnings 0",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "zod": "^3.23.8"
+  }
+}

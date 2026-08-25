@@ -1,0 +1,11 @@
+{
+  "name": "fixture-dual-app-delegating-root",
+  "private": true,
+  "scripts": {
+    "test": "pnpm --filter @fixture/web test"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^4.1.10"
+  }
+}

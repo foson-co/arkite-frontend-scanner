@@ -1,0 +1,6 @@
+# fixture：閘門存在且必過。job 名刻意不叫 format——判定認的是實際命令
+style-guard:
+  stage: check
+  script:
+    - pnpm prettier --check .
+  allow_failure: false

@@ -1,0 +1,21 @@
+# fixture：GitHub 上的 consumer。閘門齊全且都必過。
+# 兩件事刻意這樣寫：CI 檔不在 .gitlab-ci.yml，命令用 npm script 別名呼叫
+#（`pnpm format:check` 而不是 `prettier --check`）。
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pnpm install --no-frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm format:check
+      - run: pnpm typecheck
+      - run: pnpm audit --prod
+      - run: pnpm build

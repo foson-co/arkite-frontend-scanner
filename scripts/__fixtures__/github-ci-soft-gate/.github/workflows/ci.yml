@@ -1,0 +1,19 @@
+# fixture：GitHub 的放行寫法是 continue-on-error，不是 allow_failure。
+# 只認 GitLab 的關鍵字，會把「掛著放行的閘門」判成必過——那比沒閘門更糟，
+# 因為看板是綠的。
+name: CI
+
+on:
+  pull_request:
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pnpm lint
+      - run: pnpm audit --prod
+        continue-on-error: true
+      - run: pnpm format:check
+        continue-on-error: true
+      - run: pnpm build

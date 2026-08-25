@@ -1,0 +1,7 @@
+{
+  "name": "fixture-single-flight-classic",
+  "private": true,
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}

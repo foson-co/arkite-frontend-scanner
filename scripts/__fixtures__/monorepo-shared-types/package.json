@@ -1,0 +1,10 @@
+{
+  "name": "fixture-monorepo-root",
+  "private": true,
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  },
+  "scripts": {
+    "gen:api-types": "pnpm --filter api-types gen"
+  }
+}

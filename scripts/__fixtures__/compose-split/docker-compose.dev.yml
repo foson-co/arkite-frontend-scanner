@@ -1,0 +1,7 @@
+# fixture：這份只 override **後端** service。`./src:/app/src` 掛的是 Python 原始碼，
+# 跟 node_modules 無關——不可因為 find 挑中它就判前端缺 named volume。
+services:
+  api:
+    command: uvicorn app.main:app --host 0.0.0.0 --reload
+    volumes:
+      - ./src:/app/src
